@@ -33,8 +33,7 @@ A simple **Cookie Clicker demo game** built with **C# and Windows Forms**, using
    ```bash
 
    git clone https://github.com/BuketCulfaoglu/CookieClickerDemo.git
-=======
-   git clone https://github.com/yourusername/cookie-clicker-demo.git
+
 2. Open the solution in Visual Studio.
 3. Build and run the project.
 4. Start clicking cookies 🍪
