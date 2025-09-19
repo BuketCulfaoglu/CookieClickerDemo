@@ -31,6 +31,9 @@ A simple **Cookie Clicker demo game** built with **C# and Windows Forms**, using
 ### Run the App
 1. Clone the repository:
    ```bash
+
+   git clone https://github.com/BuketCulfaoglu/CookieClickerDemo.git
+=======
    git clone https://github.com/yourusername/cookie-clicker-demo.git
 2. Open the solution in Visual Studio.
 3. Build and run the project.
@@ -44,3 +47,4 @@ A simple **Cookie Clicker demo game** built with **C# and Windows Forms**, using
 - Implement save/load functionality for progress persistence
 - Add scaling costs and achievements
 - Port to Blazor for a web version
+
